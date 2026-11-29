@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../../OneDrive/Documentos/convercinhas bobas/convercinhas bobas"
+		},
+		{
+			"path": "../../OneDrive/Documentos/scripts estudos/sobre-mim/sobre-mim"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"*.asset": "yaml",
+			"*.meta": "yaml",
+			"*.prefab": "yaml",
+			"*.unity": "yaml"
+		}
+	}
+}
