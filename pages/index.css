@@ -60,13 +60,8 @@
   font-weight: 500;
 }
 
-.header__content {
-  position: absolute;
-  left: 80px;
-  top: 183px;
-}
-
 .header__title {
+  margin: 183px 0 0 0;
   font-style: normal;
   max-width: 709px;
   font-size: 58px;
@@ -104,28 +99,16 @@
 
 .header__footer {
   margin-top: auto;
-  width: 100%;
   display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  box-sizing: border-box;
+  justify-content: space-between;
+  align-items: flex-end;
 }
 
-.header__hours {
-  margin: 0 auto 0 0;
-  color: #838383;
-  position: absolute;
-  left: 80px;
-  bottom: 40px;
-}
-
-.header__address {
+.header__paragraph {
   margin: 0;
   color: #838383;
-  position: absolute;
-  bottom: 40px;
-  right: 80px;
 }
+
 .recipes {
   margin: 0;
   display: flex;
@@ -172,13 +155,16 @@
 }
 
 .recipes__video-item {
+  margin-top: 80px;
+  margin-right: 40px;
+}
+
+.recipes__iframe {
   width: 100%;
-  max-width: 480px;
+  min-width: 480px;
   height: auto;
   aspect-ratio: 16 / 9;
   border: none;
-  margin-top: 80px;
-  margin-right: 40px;
 }
 
 .recipes__video-caption {
