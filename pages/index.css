@@ -186,6 +186,7 @@
 .reservation {
   min-height: 720px;
   margin: 0;
+  padding-top: 100px;
   display: flex;
   flex-direction: column;
   position: relative;
@@ -199,7 +200,7 @@
 }
 
 .reservation__title {
-  margin: 100px auto 80px;
+  margin: 0 auto 80px;
   font-family: "Inter";
   font-style: normal;
   font-weight: 500;
@@ -216,6 +217,7 @@
 .form__fieldset {
   display: flex;
   flex-direction: column;
+  border: none;
 }
 
 .form__label {
@@ -262,7 +264,7 @@
   background-color: #2f80edb3;
 }
 
-.form__label-checkbox {
+.form__label_type_checkbox {
   font-family: "Inter";
   text-align: center;
   margin: auto;
