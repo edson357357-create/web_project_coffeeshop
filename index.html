@@ -132,7 +132,57 @@
             </div>
           </div>
         </section>
-        <section class="reservation" id="reservation"></section>
+        <section class="reservation" id="reservation">
+          <h2 class="reservation__title">Reservar uma mesa</h2>
+          <form class="reservation__form" action="">
+            <div class="form__fieldset">
+              <label class="form__label" for="name">Nome *</label>
+              <input
+                class="form__input"
+                type="text"
+                name=""
+                id="name"
+                placeholder="Nome"
+              />
+              <label class="form__label" for="guests"
+                >Número de convidados *</label
+              >
+              <input
+                class="form__input"
+                type="number"
+                name=""
+                id="guests"
+                placeholder="1-8"
+              />
+              <label class="form__label" for="date">Data & hora *</label>
+              <input
+                class="form__input"
+                type="datetime-local"
+                name=""
+                id="date"
+              />
+              <label class="form__label" for="e-mail">Seu e-mail *</label>
+              <input
+                class="form__input"
+                type="email"
+                name=""
+                id="e-mail"
+                placeholder="email@email.com"
+              />
+              <button class="form__button" type="submit">
+                Reserva uma mesa
+              </button>
+              <label class="form__label-checkbox" for="termos"
+                ><input
+                  class="form__checkbox"
+                  type="checkbox"
+                  name=""
+                  id="termos"
+                />Eu concordo com os termos de uso</label
+              >
+            </div>
+          </form>
+        </section>
       </main>
       <footer class="footer"></footer>
     </div>
